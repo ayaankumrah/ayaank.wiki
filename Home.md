@@ -1,5 +1,6 @@
-Welcome to the ayaank wiki!
+Welcome to the ayaan k wiki!
 $......$
 $ Ayaan K$
-# inc=<"studio.K"># 
+# include <"pro.h">
+# include <"Cs50.h">
 
